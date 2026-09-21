@@ -1,4 +1,4 @@
-# PU-MCL / PRIME Public Code
+# PRIME Public Code
 
 This repository contains the clean runnable code for PU-MCL / PRIME experiments with positive-unlabeled pairwise similarity labels.
 
